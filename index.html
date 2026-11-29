@@ -864,6 +864,17 @@
         html { scroll-behavior: auto; }
         .btn { transition: none; }
       }
+
+      /* Acentos dorados (vista previa aprobada 29 nov) */
+      .hl { color: var(--gold); }
+      h2::after { content: ""; display: block; width: 56px; height: 4px; border-radius: 2px; background: var(--gold); margin-top: 12px; }
+      .num { background: rgba(240,180,66,.16); color: var(--gold); }
+      .stat-big { color: var(--gold); }
+      .plan-card.pro .plan-price { color: var(--gold); }
+      .ad-slot { border: 1px solid var(--line); border-radius: 12px; padding: 22px 12px 12px; position: relative; }
+      .ad-slot::before { content: "Publicidad"; position: absolute; top: -9px; left: 14px; background: var(--bg); padding: 0 8px; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-faint); }
+      .article { transition: transform .2s ease, box-shadow .2s ease; }
+      .article:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(0,0,0,.4); }
     </style>
   </head>
   <body>
