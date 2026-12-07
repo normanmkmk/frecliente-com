@@ -1,26 +1,47 @@
 <!doctype html>
+<!-- Republicación de la actualización de lanzamiento (7 dic 2026): sin cambios de contenido, solo nueva publicación. -->
 <html lang="es">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
-    <meta name="description" content="Frecliente: la tarjeta de lealtad digital de tu negocio. Registra clientes, entrega tarjetas con QR y suma visitas escaneando. Sin papel y sin internet." />
+    <meta name="description" content="Frecliente: la tarjeta de lealtad digital de tu negocio. Ya disponible en Google Play para Android: registra clientes, entrega tarjetas con QR y suma visitas escaneando. Sin papel, sin internet y sin anuncios." />
     <link rel="canonical" href="https://frecliente.com/" />
     <meta property="og:title" content="Frecliente" />
-    <meta property="og:description" content="Frecliente: la tarjeta de lealtad digital de tu negocio. Registra clientes, entrega tarjetas con QR y suma visitas escaneando. Sin papel y sin internet." />
+    <meta property="og:description" content="Frecliente: la tarjeta de lealtad digital de tu negocio. Ya disponible en Google Play para Android: registra clientes, entrega tarjetas con QR y suma visitas escaneando. Sin papel, sin internet y sin anuncios." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://frecliente.com/" />
     <meta property="og:image" content="https://frecliente.com/assets/logo-mascota.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Frecliente" />
-    <meta name="twitter:description" content="Frecliente: la tarjeta de lealtad digital de tu negocio. Registra clientes, entrega tarjetas con QR y suma visitas escaneando. Sin papel y sin internet." />
+    <meta name="twitter:description" content="Frecliente: la tarjeta de lealtad digital de tu negocio. Ya disponible en Google Play para Android: registra clientes, entrega tarjetas con QR y suma visitas escaneando. Sin papel, sin internet y sin anuncios." />
     <meta name="twitter:image" content="https://frecliente.com/assets/logo-mascota.png" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Frecliente",
-  "url": "https://frecliente.com/"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Frecliente",
+      "url": "https://frecliente.com/"
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Frecliente",
+      "operatingSystem": "Android 7.0 o superior",
+      "applicationCategory": "BusinessApplication",
+      "softwareVersion": "1.7.67",
+      "datePublished": "2026-12-07",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.frecliente.app",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.frecliente.app",
+      "contentRating": "Everyone",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "MXN"
+      }
+    }
+  ]
 }
     </script>
     <link rel="icon" type="image/png" href="assets/logo-mascota.png" />
@@ -150,6 +171,57 @@
       .hero-price {
         margin: 14px 0 0; color: var(--ink-soft); font-size: 0.98rem; font-weight: 700;
       }
+      .launch-pill {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: rgba(242, 193, 78, 0.14); color: var(--gold);
+        border: 1px solid rgba(242, 193, 78, 0.45);
+        font-weight: 800; font-size: 0.88rem;
+        padding: 7px 14px; border-radius: 999px; margin-top: 22px;
+      }
+      .launch-pill svg { width: 16px; height: 16px; }
+      .launch-meta {
+        margin: 10px 0 0; color: var(--ink-faint);
+        font-size: 0.92rem; font-weight: 600;
+      }
+
+      /* ---------- Ya disponible en Google Play (Inicio) ---------- */
+      section.launch-section { padding: 40px 0 4px; }
+      .launch-card {
+        background: linear-gradient(160deg, var(--surface-2), var(--surface));
+        border: 1px solid rgba(242, 193, 78, 0.4); border-radius: 24px;
+        padding: 30px 28px;
+        display: flex; flex-wrap: wrap; align-items: center;
+        gap: 20px 28px; justify-content: space-between;
+      }
+      .launch-card h2 { font-size: clamp(1.4rem, 3.5vw, 1.9rem); margin: 0 0 8px; }
+      .launch-card p { color: var(--ink-soft); margin: 0; max-width: 36rem; }
+      .launch-facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+      .launch-facts span {
+        background: rgba(4, 16, 31, 0.45); border: 1px solid var(--line);
+        border-radius: 999px; padding: 6px 13px;
+        font-size: 0.85rem; font-weight: 700; color: var(--ink-soft);
+      }
+      .launch-card .btn { flex: 0 0 auto; }
+      @media (max-width: 560px) {
+        .launch-card { padding: 26px 20px; }
+        .launch-card .btn { width: 100%; justify-content: center; text-align: center; }
+      }
+
+      /* ---------- Ficha de la app (Descargar) ---------- */
+      .app-facts {
+        display: grid; gap: 12px; grid-template-columns: repeat(2, 1fr);
+        max-width: 820px; margin: 26px auto 0; text-align: left;
+      }
+      @media (min-width: 760px) { .app-facts { grid-template-columns: repeat(4, 1fr); } }
+      .app-fact {
+        background: rgba(4, 16, 31, 0.45); border: 1px solid var(--line);
+        border-radius: 14px; padding: 14px 16px;
+      }
+      .app-fact .k {
+        font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em;
+        text-transform: uppercase; color: var(--ink-faint);
+      }
+      .app-fact .v { font-weight: 800; color: var(--ink); margin-top: 3px; font-size: 0.98rem; }
       .download-actions {
         display: flex; flex-direction: column; gap: 14px;
         align-items: stretch; max-width: 430px; margin: 0 auto;
@@ -796,6 +868,7 @@
             <img src="assets/logo-mascota.png" alt="Frecliente" />
             <div class="name">Fre<span>cliente</span></div>
           </div>
+          <span class="launch-pill"><i data-lucide="badge-check"></i> Ya disponible en Google Play</span>
           <h1>Tu negocio no necesita más clientes. <span class="hl">Necesita que los que ya tienes, vuelvan.</span></h1>
           <p class="lede">Registra a tus clientes en menos de 10 segundos, dales su tarjeta digital con QR y deja que Frecliente analice tus visitas: te dice a quién felicitar, a quién invitar de vuelta y cuándo hacer una promoción. Sin internet y sin complicaciones.</p>
           <div class="cta-row">
@@ -803,10 +876,12 @@
             <a class="btn btn-ghost" href="#como-funciona" data-scroll-to="#como-funciona">Cómo funciona</a>
           </div>
           <p class="hero-price">Gratis hasta 20 clientes · Pro $199 MXN/año</p>
+          <p class="launch-meta">Versión 1.7.67 · Publicada el 7 de diciembre de 2026 · Para Android 7.0 o superior</p>
           <div class="hero-notes">
             <span><i data-lucide="smartphone"></i> Para Android</span>
             <span><i data-lucide="wifi-off"></i> Funciona sin internet</span>
             <span><i data-lucide="shield-check"></i> Tus datos quedan en tu teléfono</span>
+            <span><i data-lucide="check"></i> Sin anuncios</span>
           </div>
         </div>
 
@@ -819,6 +894,27 @@
         </div>
       </div>
     </header>
+
+    <!-- ================= YA DISPONIBLE · PESTAÑA INICIO ================= -->
+    <section class="launch-section tab-view" data-view="inicio" id="ya-disponible">
+      <div class="wrap">
+        <div class="launch-card">
+          <div>
+            <h2>Frecliente ya está en Google Play</h2>
+            <p>La app ya se puede descargar en su versión pública desde el 7 de diciembre de 2026. Búscala como Frecliente en Google Play o entra directo con el botón: tocas Instalar y en segundos la tienes en tu teléfono, gratis y sin anuncios.</p>
+            <div class="launch-facts">
+              <span>Versión 1.7.67</span>
+              <span>Publicada: 7 dic 2026</span>
+              <span>Android 7.0 o superior</span>
+              <span>Categoría: Negocios</span>
+              <span>10+ descargas</span>
+              <span>Sin anuncios</span>
+            </div>
+          </div>
+          <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.frecliente.app" target="_blank" rel="noopener noreferrer">Descargar en Google Play</a>
+        </div>
+      </div>
+    </section>
 
     <!-- ================= CÓMO FUNCIONA · PESTAÑA INICIO ================= -->
     <section id="como-funciona" class="tab-view" data-view="inicio">
@@ -1042,7 +1138,7 @@
     <section class="tab-view" data-view="inicio" id="ultimo-consejo">
       <div class="wrap">
         <div class="latest-tip">
-                    <div class="latest-tip-head">
+          <div class="latest-tip-head">
             <span class="latest-tip-label"><i data-lucide="lightbulb"></i> Último consejo</span>
             <span class="latest-tip-cat" data-latest-tag>Tu Panel</span>
           </div>
@@ -1636,7 +1732,7 @@
           </details>
           <details class="faq">
             <summary>¿Cómo y cuándo puedo descargar Frecliente?</summary>
-            <p>Frecliente es para teléfonos Android y ya está disponible en Google Play: búscala como Frecliente o entra desde el botón “Descargar en Google Play” de esta página, en Inicio o en la pestaña Descargar. Por ahora no hay versión para iPhone.</p>
+            <p>Frecliente es para teléfonos Android y ya está disponible en Google Play: se publicó el 7 de diciembre de 2026 (versión 1.7.67) y necesitas un teléfono con Android 7.0 o superior. Búscala como Frecliente o entra desde el botón “Descargar en Google Play” de esta página, en Inicio o en la pestaña Descargar: tocas Instalar y se descarga gratis, sin anuncios. Por ahora no hay versión para iPhone.</p>
           </details>
           <details class="faq">
             <summary>¿Cómo registro a un cliente?</summary>
@@ -1775,9 +1871,9 @@
           <img src="assets/logo-mascota.png" alt="Frecliente" />
           <h2>Descarga Frecliente para Android</h2>
           <p>
-            Frecliente ya está disponible en Google Play. Descárgala gratis,
-            registra hasta 20 clientes y, si tu negocio crece, pásate a Pro
-            cuando lo necesites.
+            Frecliente ya está disponible en Google Play desde el 7 de diciembre
+            de 2026. Descárgala gratis, registra hasta 20 clientes y, si tu
+            negocio crece, pásate a Pro cuando lo necesites.
           </p>
           <div class="download-actions">
             <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.frecliente.app" target="_blank" rel="noopener noreferrer">Descargar en Google Play</a>
@@ -1796,6 +1892,24 @@
               Escríbenos: contacto@frecliente.com
             </a>
           </p>
+          <div class="app-facts" aria-label="Datos de la app en Google Play">
+            <div class="app-fact">
+              <div class="k">Versión actual</div>
+              <div class="v">1.7.67</div>
+            </div>
+            <div class="app-fact">
+              <div class="k">Publicada</div>
+              <div class="v">7 dic 2026</div>
+            </div>
+            <div class="app-fact">
+              <div class="k">Requiere</div>
+              <div class="v">Android 7.0+</div>
+            </div>
+            <div class="app-fact">
+              <div class="k">Categoría</div>
+              <div class="v">Negocios</div>
+            </div>
+          </div>
           <div class="install-steps">
             <div class="s">
               <strong>1. Descarga desde Google Play</strong>
@@ -1893,6 +2007,7 @@
           <p>La idea es sencilla: registrar a un cliente toma menos de 10 segundos, solo con su nombre y su teléfono. Cada visita se suma escaneando el código QR de su tarjeta, y el negocio ve quiénes son sus mejores clientes, en qué días y horas llega más gente, quién dejó de venir y quién es nuevo.</p>
           <p>En “Mi negocio”, en Ajustes, configuras tu horario en formato de 24 horas: fijo o flexible por día.</p>
           <p>Frecliente tiene un plan gratis (hasta 20 clientes) y un plan Pro de $199 MXN al año (clientes ilimitados y respaldo en el propio Google Drive del usuario, con 7 días de prueba gratis). La app no tiene anuncios.</p>
+          <p>Frecliente se publicó en Google Play el 7 de diciembre de 2026 (versión 1.7.67) y está disponible para cualquier teléfono con Android 7.0 o superior, en la categoría Negocios.</p>
           <p>Este sitio, frecliente.com, es la página oficial de la app: aquí se explica cómo funciona, se publican consejos para negocios y los ensayos del Blog, y desde aquí la puedes descargar en Google Play.</p>
         </div>
       </div>
