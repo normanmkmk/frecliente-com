@@ -201,10 +201,14 @@
         border-radius: 999px; padding: 6px 13px;
         font-size: 0.85rem; font-weight: 700; color: var(--ink-soft);
       }
-      .launch-card .btn { flex: 0 0 auto; }
+      .launch-link {
+        flex: 0 0 auto;
+        color: var(--gold); font-weight: 800; font-size: 1.05rem;
+        text-decoration: underline; text-underline-offset: 4px;
+      }
+      .launch-link:hover { color: #ffd166; }
       @media (max-width: 560px) {
         .launch-card { padding: 26px 20px; }
-        .launch-card .btn { width: 100%; justify-content: center; text-align: center; }
       }
 
       /* ---------- Ficha de la app (Descargar) ---------- */
@@ -664,19 +668,6 @@
       @media (min-width: 1020px) {
         .topnav .links a { padding: 9px 11px; font-size: 0.94rem; }
       }
-      /* CTA fijo en móvil */
-      .mobile-cta-bar { display: none; }
-      @media (max-width: 879px) {
-        body { padding-bottom: 78px; }
-        .mobile-cta-bar {
-          display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
-          background: var(--bg-deep); border-top: 1px solid var(--line);
-          padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
-          box-shadow: 0 -10px 30px rgba(0,0,0,0.45);
-        }
-        .mobile-cta-bar .btn { width: 100%; justify-content: center; text-align: center; font-size: 1rem; padding: 13px 18px; }
-      }
-
       /* ---------- Último consejo (Inicio) ---------- */
       .latest-tip {
         background: var(--surface); border: 1px solid var(--line);
@@ -901,7 +892,7 @@
         <div class="launch-card">
           <div>
             <h2>Frecliente ya está en Google Play</h2>
-            <p>La app ya se puede descargar en su versión pública desde el 7 de diciembre de 2026. Búscala como Frecliente en Google Play o entra directo con el botón: tocas Instalar y en segundos la tienes en tu teléfono, gratis y sin anuncios.</p>
+            <p>La app ya se puede descargar en su versión pública desde el 7 de diciembre de 2026. Búscala como Frecliente en Google Play o entra directo con el enlace: tocas Instalar y en segundos la tienes en tu teléfono, gratis y sin anuncios.</p>
             <div class="launch-facts">
               <span>Versión 1.7.67</span>
               <span>Publicada: 7 dic 2026</span>
@@ -911,7 +902,7 @@
               <span>Sin anuncios</span>
             </div>
           </div>
-          <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.frecliente.app" target="_blank" rel="noopener noreferrer">Descargar en Google Play</a>
+          <a class="launch-link" href="https://play.google.com/store/apps/details?id=com.frecliente.app" target="_blank" rel="noopener noreferrer">Descargar en Google Play</a>
         </div>
       </div>
     </section>
@@ -2078,11 +2069,6 @@
         </div>
       </div>
     </footer>
-
-    <!-- ================= CTA FIJO EN MÓVIL ================= -->
-    <div class="mobile-cta-bar">
-      <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.frecliente.app" target="_blank" rel="noopener noreferrer">Descargar en Google Play</a>
-    </div>
 
     <!-- ================= BANNER DE COOKIES ================= -->
     <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Aviso de cookies" hidden>
