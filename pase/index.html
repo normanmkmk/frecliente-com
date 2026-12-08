@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tu tarjeta de fidelización — Frecliente</title>
+<style>
+  :root { --bg: #071a30; --accent: #38bdf8; --gold: #f2c14e; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center;
+    justify-content: center; background: var(--bg); color: #eaf4fc;
+    font-family: Manrope, system-ui, -apple-system, "Segoe UI", sans-serif;
+    padding: 24px; text-align: center;
+  }
+  main { max-width: 420px; width: 100%; }
+  img.logo { width: 96px; height: 96px; border-radius: 50%; background: #fff; }
+  h1 { font-size: 1.5rem; margin: 20px 0 8px; }
+  p { color: #b9d2e6; line-height: 1.55; margin: 0 0 20px; }
+  a.button {
+    display: none; background: var(--accent); color: #04263f;
+    font-weight: 700; text-decoration: none; border-radius: 999px;
+    padding: 14px 28px; font-size: 1rem;
+  }
+  a.home { color: var(--gold); }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="/assets/logo-mascota.png" alt="Frecliente">
+  <h1 id="title">Tu tarjeta de fidelización</h1>
+  <p id="message">Estamos preparando tu pase de Google Wallet…</p>
+  <p><a class="button" id="open" href="#">Agregar a Google Wallet</a></p>
+  <p id="home" hidden><a class="home" href="https://frecliente.com/">Ir a frecliente.com</a></p>
+</main>
+<script>
+(function () {
+  var SERVICE = 'https://frecliente-wallet.gles-03-03.workers.dev';
+  var title = document.getElementById('title');
+  var message = document.getElementById('message');
+  var open = document.getElementById('open');
+  var home = document.getElementById('home');
+
+  function fail() {
+    title.textContent = 'Este enlace ya no está disponible';
+    message.textContent =
+      'El enlace de tu tarjeta venció o no es válido. ' +
+      'Pídele al negocio que te lo mande de nuevo.';
+    home.hidden = false;
+  }
+
+  // Code arrives as /pase/<code> (served by 404.html on GitHub
+  // Pages) or as /pase/?c=<code> (this page directly).
+  var match = location.pathname.match(/\/pase\/([A-Za-z0-9]{12})\/?$/);
+  var code = match ? match[1]
+    : new URLSearchParams(location.search).get('c');
+  if (!code || !/^[A-Za-z0-9]{12}$/.test(code)) { fail(); return; }
+
+  fetch(SERVICE + '/resolve/' + code)
+    .then(function (res) {
+      if (!res.ok) throw new Error('not found');
+      return res.json();
+    })
+    .then(function (data) {
+      if (!data.url) throw new Error('empty');
+      open.href = data.url;
+      open.style.display = 'inline-block';
+      message.textContent =
+        'Toca el botón para guardar tu tarjeta en Google Wallet. ' +
+        'Se actualiza sola con cada visita.';
+      location.replace(data.url);
+    })
+    .catch(fail);
+})();
+</script>
+</body>
+</html>
