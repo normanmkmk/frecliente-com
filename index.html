@@ -814,6 +814,10 @@
       }
       .blog-notice h3 { margin: 0 0 10px; font-size: 1.25rem; font-weight: 800; }
       .blog-notice p { margin: 0; color: var(--ink-soft); font-size: 1rem; }
+      .blog-meta { color: var(--ink-faint); font-size: 0.88rem; font-weight: 700; margin-bottom: 8px; }
+      .article h3 a { color: var(--ink); text-decoration: none; }
+      .article h3 a:hover { color: var(--accent); text-decoration: underline; }
+      .article .read-more { margin-top: auto; padding-top: 4px; font-weight: 700; }
 
       /* Acentos dorados (vista previa aprobada 29 nov) */
       .hl { color: var(--gold); }
@@ -1454,7 +1458,7 @@
               <div class="ic"><i data-lucide="users"></i></div>
               <div>
                 <h3>Mensajes a un grupo</h3>
-                <p>Elige un grupo — Todos, Oro, Plata, Cobre, Top, Por reactivar o Nuevos — o mantén presionado un contacto para elegir varios a mano; usa uno de los 10 mensajes predefinidos, edítalo a tu gusto, y se envían uno por uno por WhatsApp con su contador de enviados, así avisas una promoción o invitas de vuelta a muchos clientes sin escribirles uno por uno.</p>
+                <p>Con el botón «Filtros» eliges nivel, comportamiento o grupo (Top, Por reactivar o Registrados hace poco), o mantén presionado un contacto para elegir varios a mano; usa uno de los 10 mensajes predefinidos, edítalo a tu gusto, y si quieres adjunta una foto de tu promoción: se envía junto con el mensaje a cada cliente por WhatsApp, uno por uno, con su contador de enviados, así avisas una promoción o invitas de vuelta a muchos clientes sin escribirles uno por uno.</p>
               </div>
             </div>
             <div class="feature">
@@ -1704,9 +1708,15 @@
       <div class="wrap">
         <h2>Blog</h2>
         <p class="section-lede">Nuevo ensayo cada viernes.</p>
-        <div class="blog-notice">
-          <h3>Los ensayos están por empezar</h3>
-          <p>El Blog cambia de formato: de aquí en adelante publicamos un ensayo cada semana, los viernes. El primer ensayo llega el viernes 11 de diciembre de 2026.</p>
+        <div class="blog" id="blog-list">
+          <article class="article">
+            <img class="article-img" src="assets/blog-ritmo-clientes-2026.webp" alt="Interior de una cafetería: la dueña conversa con una clienta habitual en el mostrador mientras otros clientes entran y salen" width="2048" height="1152" loading="lazy" />
+            <div class="blog-meta">11 de diciembre de 2026 · ~12 minutos de lectura</div>
+            <h3><a href="blog/el-ritmo-de-tus-clientes.html">El ritmo de tus clientes: cada cuánto vuelven y por qué importa</a></h3>
+            <p>Qué es la frecuencia de recompra, por qué el promedio engaña y cómo saber cuándo un cliente se está alejando.</p>
+            <p class="read-more"><a href="blog/el-ritmo-de-tus-clientes.html">Leer el ensayo</a></p>
+          </article>
+          <div class="ad-slot"></div>
         </div>
       </div>
     </section>
@@ -1751,7 +1761,11 @@
           </details>
           <details class="faq">
             <summary>¿Puedo enviar un mensaje a varios clientes a la vez?</summary>
-            <p>Sí. En el Directorio eliges un grupo — Todos, Oro, Plata, Cobre, Top, Por reactivar o Nuevos — o mantienes presionado un contacto para elegir varios a mano. Usas uno de los 10 mensajes predefinidos, lo editas a tu gusto, y se envían uno por uno por WhatsApp, con su contador de enviados. Así avisas una promoción o invitas de vuelta a muchos clientes sin escribirles uno por uno.</p>
+            <p>Sí. En el Directorio, con el botón «Filtros» eliges nivel, comportamiento o grupo (Top, Por reactivar o Registrados hace poco), o mantienes presionado un contacto para elegir varios a mano. Usas uno de los 10 mensajes predefinidos, lo editas a tu gusto, y se envían uno por uno por WhatsApp, con su contador de enviados. Así avisas una promoción o invitas de vuelta a muchos clientes sin escribirles uno por uno.</p>
+          </details>
+          <details class="faq">
+            <summary>¿Puedo adjuntar una foto a los mensajes de WhatsApp?</summary>
+            <p>Sí. En la pantalla de mensaje, toca «Añadir imagen promocional» y elige una foto de tu galería — por ejemplo, la foto de tu promoción — y se envía junto con el mensaje a cada cliente. La galería solo se abre si tú eliges una imagen; la foto solo se adjunta al mensaje de WhatsApp que tú envías, y Frecliente no la sube a ningún servidor: no hay servidores, los datos se quedan en tu teléfono. La primera vez, tu teléfono te pedirá permiso para ver tus fotos; si lo niegas, la pantalla sigue funcionando igual, solo sin imagen.</p>
           </details>
           <details class="faq">
             <summary>¿Qué son los niveles Cobre, Plata y Oro? ¿Y la recompensa de cada 10 visitas?</summary>
