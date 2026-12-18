@@ -85,6 +85,12 @@
       .bridge p { margin: 0; }
       .refs { font-size: 0.9rem; }
       .refs li { margin-bottom: 10px; }
+      .note-nav { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 6px; }
+      .note-nav-link { flex: 1 1 240px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; text-decoration: none; display: block; }
+      .note-nav-link:hover { border-color: var(--accent); }
+      .note-nav-link .dir { display: block; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+      .note-nav-link .ttl { display: block; color: var(--ink); font-weight: 700; font-size: 0.98rem; line-height: 1.35; }
+      .note-nav-link.next { text-align: right; }
       .back-bottom { margin: 20px 0 34px; }
       footer { border-top: 1px solid var(--line); padding: 34px 0 44px; color: var(--ink-faint); font-size: 0.9rem; }
       footer .wrap { max-width: 1080px; }
@@ -224,6 +230,9 @@
             <li>Kahn, B. E., Kalwani, M. U. y Morrison, D. G. (1988). «Niching Versus Change-of-Pace Brands: Using Purchase Frequencies and Penetration Rates to Infer Brand Positionings». <em>Journal of Marketing Research</em>, 25(4), 384–390. DOI: 10.2307/3172949.</li>
           </ol>
         </article>
+        <nav class="note-nav" aria-label="Más notas del Blog">
+          <a class="note-nav-link next" href="clientes-en-riesgo-churn.html"><span class="dir">Nota siguiente →</span><span class="ttl">Clientes en riesgo: el churn que nadie te avisa</span></a>
+        </nav>
         <p class="back-bottom"><a class="back-link" href="https://frecliente.com/#blog">← Volver al Blog</a></p>
       </div>
     </main>
