@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <title>Clientes en riesgo: el churn que nadie te avisa — Frecliente</title>
+    <meta name="description" content="En un negocio sin contrato el cliente no cancela: simplemente deja de venir. Aprende qué es el churn silencioso, por qué el mismo silencio significa cosas distintas según el ritmo de cada cliente y a quién escribirle primero." />
+    <link rel="canonical" href="https://frecliente.com/blog/clientes-en-riesgo-churn.html" />
+    <link rel="icon" type="image/png" href="../assets/logo-mascota.png" />
+    <meta property="og:title" content="Clientes en riesgo: el churn que nadie te avisa" />
+    <meta property="og:description" content="En un negocio sin contrato el cliente no cancela: simplemente deja de venir. Aprende qué es el churn silencioso, por qué el mismo silencio significa cosas distintas según el ritmo de cada cliente y a quién escribirle primero." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://frecliente.com/blog/clientes-en-riesgo-churn.html" />
+    <meta property="og:image" content="https://frecliente.com/assets/blog-clientes-en-riesgo-2026.webp" />
+    <meta property="article:published_time" content="2026-12-18" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Clientes en riesgo: el churn que nadie te avisa" />
+    <meta name="twitter:description" content="En un negocio sin contrato el cliente no cancela: simplemente deja de venir. Aprende qué es el churn silencioso, por qué el mismo silencio significa cosas distintas según el ritmo de cada cliente y a quién escribirle primero." />
+    <meta name="twitter:image" content="https://frecliente.com/assets/blog-clientes-en-riesgo-2026.webp" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Clientes en riesgo: el churn que nadie te avisa",
+  "description": "En un negocio sin contrato el cliente no cancela: simplemente deja de venir. Aprende qué es el churn silencioso, por qué el mismo silencio significa cosas distintas según el ritmo de cada cliente y a quién escribirle primero.",
+  "image": "https://frecliente.com/assets/blog-clientes-en-riesgo-2026.webp",
+  "datePublished": "2026-12-18",
+  "author": { "@type": "Organization", "name": "Frecliente", "url": "https://frecliente.com/" },
+  "publisher": { "@type": "Organization", "name": "Frecliente", "url": "https://frecliente.com/" },
+  "mainEntityOfPage": "https://frecliente.com/blog/clientes-en-riesgo-churn.html"
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+    <style>
+      :root {
+        --bg: #071a30; --bg-deep: #04101f; --surface: #0b2745; --surface-2: #0e2f52;
+        --line: rgba(125, 190, 248, 0.16); --ink: #eef6ff; --ink-soft: #b9d2ea;
+        --ink-faint: #7fa3c4; --accent: #38bdf8; --accent-strong: #1d9bf0;
+        --accent-ink: #03263f; --gold: #f2c14e; --silver: #c9d4de; --radius: 18px;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body { margin: 0; font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg); color: var(--ink); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+      img { max-width: 100%; }
+      a { color: var(--accent); }
+      .wrap { max-width: 840px; margin: 0 auto; padding: 0 20px; }
+      .topbar { border-bottom: 1px solid var(--line); background: var(--bg-deep); }
+      .topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; max-width: 1080px; }
+      .brandline { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 800; font-size: 1.15rem; text-decoration: none; }
+      .brandline img { width: 40px; height: 40px; border-radius: 25%; }
+      .brandline span { color: var(--accent); }
+      .brandline .brandword { color: var(--ink); }
+      .back-link { display: inline-flex; align-items: center; gap: 7px; color: var(--ink-soft); font-weight: 700; text-decoration: none; font-size: 0.95rem; }
+      .back-link:hover { color: #ffffff; text-decoration: underline; }
+      main { padding: 34px 0 10px; }
+      .article { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 26px; display: flex; flex-direction: column; }
+      .article h1 { margin: 0 0 12px; font-size: 1.55rem; font-weight: 800; line-height: 1.25; }
+      .article h2 { margin: 30px 0 10px; font-size: 1.3rem; font-weight: 800; line-height: 1.25; color: var(--ink); }
+      .article h2:first-of-type { margin-top: 24px; }
+      .article h3 { margin: 22px 0 8px; font-size: 1.08rem; font-weight: 800; color: var(--ink); }
+      .article p { margin: 0 0 12px; color: var(--ink-soft); font-size: 0.96rem; }
+      .article p:last-child { margin-bottom: 0; }
+      .article p strong, .article li strong { color: var(--ink); }
+      .article ul, .article ol { margin: 0 0 12px; padding-left: 22px; color: var(--ink-soft); font-size: 0.96rem; }
+      .article li { margin-bottom: 8px; }
+      .article li:last-child { margin-bottom: 0; }
+      .dek { margin: 0 0 10px; color: var(--ink-soft); font-size: 1.05rem; }
+      .meta { color: var(--ink-faint); font-size: 0.9rem; font-weight: 700; margin: 0 0 18px; }
+      .hero-img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: center; border-radius: 12px; display: block; margin-bottom: 20px; background: var(--surface-2); }
+      .toc { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 0 0 22px; }
+      .toc p { margin: 0 0 8px; font-weight: 800; color: var(--ink); font-size: 0.96rem; }
+      .toc ul { margin: 0; padding-left: 20px; }
+      .toc li { margin-bottom: 4px; }
+      .toc a { text-decoration: none; font-weight: 600; }
+      .toc a:hover { text-decoration: underline; }
+      .formula { text-align: center; font-size: 1.05rem; margin: 4px 0 14px; }
+      .callout { background: rgba(56, 189, 248, 0.08); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 0 0 14px; }
+      .callout p { margin: 0; }
+      .bridge { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 22px 0 6px; }
+      .bridge p { margin: 0; }
+      .refs { font-size: 0.9rem; }
+      .refs li { margin-bottom: 10px; }
+      .note-nav { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 6px; }
+      .note-nav-link { flex: 1 1 240px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; text-decoration: none; display: block; }
+      .note-nav-link:hover { border-color: var(--accent); }
+      .note-nav-link .dir { display: block; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+      .note-nav-link .ttl { display: block; color: var(--ink); font-weight: 700; font-size: 0.98rem; line-height: 1.35; }
+      .note-nav-link.next { text-align: right; }
+      .back-bottom { margin: 20px 0 34px; }
+      footer { border-top: 1px solid var(--line); padding: 34px 0 44px; color: var(--ink-faint); font-size: 0.9rem; }
+      footer .wrap { max-width: 1080px; }
+      footer .frow { display: flex; flex-wrap: wrap; gap: 10px 26px; align-items: center; justify-content: space-between; }
+      footer .brandline { font-size: 1rem; color: var(--ink-soft); }
+      footer .brandline img { width: 30px; height: 30px; }
+      footer .mail-link { display: inline-flex; align-items: center; gap: 7px; color: var(--ink-soft); font-weight: 700; text-decoration: none; }
+      footer .mail-link:hover { color: #ffffff; text-decoration: underline; }
+      footer .mail-link svg { width: 18px; height: 18px; color: var(--accent); }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap">
+        <a class="brandline" href="https://frecliente.com/">
+          <img src="../assets/logo-mascota.png" alt="Frecliente" />
+          <span class="brandword">Fre<span>cliente</span></span>
+        </a>
+        <a class="back-link" href="https://frecliente.com/#blog">← Volver al Blog</a>
+      </div>
+    </header>
+    <main>
+      <div class="wrap">
+        <article class="article">
+          <img class="hero-img" src="../assets/blog-clientes-en-riesgo-2026.webp" alt="Interior de una barbería: el dueño mira pensativo una silla vacía junto a la ventana mientras otros clientes entran y salen" width="2048" height="1152" />
+          <h1>Clientes en riesgo: el churn que nadie te avisa</h1>
+          <p class="dek">En un negocio sin contrato el cliente no cancela: simplemente deja de venir. Aprende qué es el churn silencioso, por qué el mismo silencio significa cosas distintas según el ritmo de cada cliente y a quién escribirle primero.</p>
+          <p class="meta">18 de diciembre de 2026 · ~12 minutos de lectura</p>
+
+          <nav class="toc" aria-label="Índice del ensayo">
+            <p>Índice</p>
+            <ul>
+              <li><a href="#que-mide">Qué mide</a></li>
+              <li><a href="#el-concepto">El concepto</a></li>
+              <li><a href="#como-se-ve-en-tu-negocio">Cómo se ve en tu negocio</a></li>
+              <li><a href="#que-hacer-con-esto">Qué hacer con esto</a></li>
+              <li><a href="#referencias">Referencias</a></li>
+            </ul>
+          </nav>
+
+          <p>Dos clientes llevan treinta días sin venir. El primero venía cada semana, sin falta, desde hace meses. El segundo viene cada tres meses, también sin falta, desde hace años. Para el primero ya pasó algo: lleva cuatro visitas de atraso. Para el segundo no ha pasado nada: todavía le faltan dos meses para su próxima visita normal.</p>
+          <p>Sin embargo, la regla más repetida para detectar clientes perdidos los trata igual: «treinta días sin venir = cliente en riesgo». Esa regla es cómoda, es fácil de programar y está mal. Trata dos silencios opuestos como si fueran el mismo silencio, y por eso produce dos errores a la vez: te hace perseguir a quien no se ha ido y te hace llegar tarde con quien sí se está yendo.</p>
+          <p>Este ensayo trata de esa diferencia. El concepto central tiene nombre propio —<strong>churn</strong>— y viene del mundo de las suscripciones, donde perder un cliente es un hecho que se registra. En un negocio local no hay registro de salida: hay ausencia. Y la ausencia solo significa algo cuando se compara contra el <a href="/blog/el-ritmo-de-tus-clientes.html">ritmo de clientes</a> de cada persona, no contra un plazo fijo para todos. Esa es la tesis: en un negocio sin contrato la deserción no se observa, se infiere. Y se infiere bien o se infiere mal.</p>
+          <h2 id="que-mide">Qué mide</h2>
+          <h3>Churn o deserción</h3>
+          <p>El <strong>churn</strong> —también llamado <strong>deserción</strong> (<em>customer churn, defection, attrition</em>)— es la proporción de clientes que dejan de venir en un periodo [3][5]. El término se popularizó en los servicios: Frederick Reichheld y W. Earl Sasser lo pusieron en el centro de la gestión en 1990 al hablar de las «deserciones» de clientes como el desperdicio que los servicios no se permitían mirar [5]. Desde entonces la palabra vive en todas partes, pero casi siempre con un supuesto escondido: que la salida se puede contar.</p>
+          <p>Con contrato, se puede. Una suscripción, una cuenta bancaria o un plan telefónico tienen un acto formal de salida: la cancelación. La tasa de churn se calcula entonces de forma directa: cancelaciones del periodo ÷ clientes al inicio del periodo. La definición corriente lo dice sin rodeos: si empezaste el periodo con 500 clientes y perdiste 50, tu churn es 10 % [10]. Es aritmética limpia porque el numerador existe: alguien firmó, alguien canceló, quedó registrado.</p>
+          <p><em>Ejemplo ilustrativo.</em> Un gimnasio con membresía mensual empieza el mes con 500 socios y 50 cancelan: churn de 10 % en el mes. El dueño sabe exactamente quiénes se fueron, cuándo y —si pregunta al cancelar— hasta por qué. Su problema es de retención, pero no de detección: la lista de perdidos se genera sola.</p>
+          <h3>Contractual contra no contractual</h3>
+          <p>La literatura de análisis de bases de clientes ordena este punto con una distinción que conviene memorizar. Peter Fader y Bruce Hardie separan los negocios en <strong>contractuales</strong> y <strong>no contractuales</strong> según una sola pregunta: ¿la «muerte» del cliente se observa o no se observa? [3] En el mundo contractual, el cliente cancela y lo sabes. En el mundo no contractual —una barbería, una cafetería, un taller, una estética— el cliente simplemente deja de aparecer. Nadie firma su salida. Nadie te avisa.</p>
+          <p>Esa diferencia parece menor y lo cambia todo. En el mundo contractual, «perdí un cliente» es un hecho con fecha. En el no contractual, «perdí un cliente» es una inferencia: una conclusión que sacas de un silencio, y que puede estar equivocada. El cliente que lleva cuarenta días sin venir puede haberse mudado, puede estar de vacaciones, puede haber cambiado de trabajo y de ruta, o puede estar a punto de entrar por la puerta mañana. No lo sabes. Lo único observable es la ausencia, y la ausencia se mide con dos piezas que ya conoces del primer ensayo de esta serie: la <strong>recencia</strong> —los días desde la última visita— y el <strong>ritmo</strong> —cada cuánto solía venir esa persona— [1][2].</p>
+          <p>Por eso la fórmula de la suscripción no se puede copiar tal cual a un negocio local. No porque la idea sea mala, sino porque el numerador no existe: no hay cancelaciones que contar. Quien importa la fórmula sin darse cuenta termina inventando el numerador con una regla arbitraria —«treinta días sin venir cuenta como perdido»— y luego administra el negocio sobre ese invento. La lista de «clientes perdidos» que sale de ahí mezcla a los que se fueron, a los que están de viaje y a los que simplemente vienen cada dos meses. Y una lista que mezcla todo no sirve para actuar: o escribes a todos y pareces desesperado, o no escribes a nadie y llegas tarde con el que sí importaba.</p>
+          <p><em>Ejemplo ilustrativo.</em> Una estética marca como «perdida» a toda clienta con más de treinta días sin venir. Su clienta más fiel viene cada cuarenta y cinco días, puntual como reloj, desde hace dos años: aparece en la lista de perdidas cada ciclo, una y otra vez. Mientras tanto, una clienta semanal que lleva veinticinco días sin aparecer —ya se saltó tres visitas— no aparece en ninguna lista, porque todavía no cumple los treinta días. La regla grita donde no pasa nada y calla donde sí pasa. (Las cifras de este ejemplo son ilustrativas, no datos de ningún negocio real.)</p>
+          <div class="callout">
+            <p><strong>Qué hacer con esto:</strong> antes de decir «perdí clientes», pregunta contra qué ritmo estás midiendo el silencio. Si la respuesta es un plazo fijo igual para todos, no estás midiendo deserción: estás midiendo el calendario.</p>
+          </div>
+          <h2 id="el-concepto">El concepto</h2>
+          <h3>El churn silencioso</h3>
+          <p>Que la deserción no se observe no es un defecto de tu registro: es la naturaleza del negocio sin contrato, y tiene nombre propio en la investigación: <strong>churn silencioso</strong> (<em>silent churn, silent attrition</em>). Eva Ascarza, Oded Netzer y Bruce Hardie lo estudiaron en 2018 en bases donde los clientes sí podían cancelar formalmente, y encontraron que muchos, pudiendo decir adiós, preferían irse sin decir nada [4]. El título de su artículo lo resume: hay clientes que prefieren irse sin despedirse.</p>
+          <p>Lo que encontraron importa para cualquier negocio local, aunque su contexto fuera híbrido —en sus datos cancelar era posible; en tu negocio, todo el churn es silencioso por definición—. Tres hallazgos se trasladan directo. Primero: los clientes silenciosos se desconectan muy temprano y rara vez formalizan su salida; es decir, el silencio no es una etapa previa a la salida, es la salida misma [4]. Segundo: tratar a un cliente silencioso como si siguiera activo distorsiona las cuentas: tu base parece más grande y más sana de lo que es [4]. Tercero, y quizá el más útil: los que se van en silencio responden a los mensajes de forma muy distinta que los que se van abiertamente, de modo que una sola estrategia de retención para todos no es apropiada [4]. El mensaje que funciona para quien te dijo «ya no vengo» no es el que funciona para quien simplemente dejó de aparecer.</p>
+          <p>Traducido a tu puerta: el cliente que se está yendo no te va a mandar un aviso. No habrá una conversación de despedida ni un formulario de cancelación donde preguntarle el motivo. La única señal es que su ritmo se rompe. Por eso detectar el riesgo no es un trámite administrativo: es leer silencios, y leerlos a tiempo, porque cuando el silencio ya es largo la conversación llega tarde.</p>
+          <h3>P(alive): la probabilidad de seguir activo</h3>
+          <p>Si la deserción no se observa, ¿cómo se estima? La respuesta clásica de la investigación es no fingir certeza, sino estimar una probabilidad. En 1987, David Schmittlein, Donald Morrison y Richard Colombo publicaron el modelo <strong>Pareto/NBD</strong>, construido exactamente para negocios donde la «muerte» del cliente no se observa [1]. La idea es elegante: mientras un cliente está activo, sus visitas llegan con una cadencia propia —el modelo lo trata como un proceso de Poisson, es decir, visitas que ocurren a un ritmo medio constante, con la irregularidad normal de la vida—; en algún momento no observado, el cliente puede volverse inactivo y dejar de venir para siempre [1].</p>
+          <p>Con ese planteamiento, Schmittlein y sus coautores demostraron que bastan tres cifras por cliente para estimar lo esencial: la <strong>frecuencia</strong> (cuántas veces vino), la <strong>recencia</strong> (cuándo fue la última vez) y el <strong>tiempo de observación</strong> (desde cuándo lo estás mirando) [1]. Con solo eso se calcula la <strong>P(alive)</strong>, la probabilidad de que ese cliente siga activo hoy [1][9]. En 2005, Fader, Hardie y Ka Lok Lee publicaron el modelo <strong>BG/NBD</strong>, una versión más simple de implementar del mismo planteamiento —el cliente puede volverse inactivo después de cualquier visita, con una probabilidad que varía entre clientes—, pensada para que el cálculo cupiera incluso en una hoja de cálculo [2]. Fader y Hardie publicaron después la fórmula cerrada de la P(alive) en ese modelo y su lectura: la probabilidad de que el cliente no haya «muerto» después de su última compra, dados su frecuencia, su recencia y su tiempo de observación [9].</p>
+          <p>Lo que estos modelos enseñan, más allá de la matemática, es una forma de pensar: el riesgo es gradual, no un interruptor. Un cliente no pasa de «activo» a «perdido» en un día concreto; su probabilidad de seguir activo va bajando a medida que el silencio se alarga respecto a su propio ritmo. El semanal que lleva diez días sin venir probablemente sigue activo —se atrasó un poco—; el mismo semanal a los cuarenta días probablemente ya no. Entre esos dos puntos no hay una frontera natural: hay una pendiente. Y sumando la P(alive) de todos tus clientes se obtiene otra cifra útil: los <strong>clientes activos esperados</strong> de tu base, que casi siempre es menor que el número de nombres en tu directorio, porque el directorio cuenta también a los que ya se fueron en silencio [1][2].</p>
+          <p>Conviene ser honesto con los supuestos. Los modelos suponen un ritmo más o menos estable mientras el cliente está activo, y se rompen donde la vida se aparta de eso: la <strong>estacionalidad</strong> (el cliente que solo viene en temporada), las pausas largas legítimas (una mudanza temporal, una enfermedad, un trabajo fuera por meses) y los cambios de cadencia (quien venía cada semana y ahora, por un cambio de horario, viene cada mes sin haberse ido). En todos esos casos el silencio parece deserción y no lo es. Por eso «en riesgo» debe leerse siempre como lo que es: una inferencia con método, no un veredicto. La etiqueta sirve para decidir a quién mirar primero, no para dar a nadie por perdido.</p>
+          <p><em>Ejemplo ilustrativo.</em> Dos clientes llevan veintiún días sin venir. Uno venía cada siete días: ya se saltó dos visitas y su probabilidad de seguir activo bajó de forma importante. El otro venía cada sesenta días: todavía no le toca venir, y su probabilidad apenas se ha movido. El silencio es idéntico —veintiún días— y el significado es opuesto. Cualquier sistema que los ordene por «días sin venir» los pondrá empatados; un sistema que los ordene por atraso contra su propio ritmo pondrá primero, correctamente, al semanal. (Ejemplo ilustrativo, no datos de un negocio real.)</p>
+          <h3>El mito del 5 %</h3>
+          <p>Ningún ensayo sobre deserción está completo sin desarmar su cifra más famosa. Reichheld y Sasser afirmaron en 1990 que reducir la deserción en cinco puntos se asociaba, en sus ejemplos de empresas de servicios, a ganancias mucho mayores [5]. La frase se repitió durante décadas en cursos y conferencias, casi siempre recortada: «retener 5 % más de clientes casi duplica las ganancias».</p>
+          <p>Byron Sharp revisó esa afirmación en <em>How Brands Grow</em> y encontró lo que la frase recortada esconde: era un experimento mental, un cálculo ilustrativo, no un hallazgo medido en empresas reales; los «cinco puntos» son cinco puntos porcentuales —en muchos casos, partir la deserción a la mitad, que es una hazaña, no un ajuste—; el cálculo supone que lograrlo no cuesta nada; y los ejemplos vienen de empresas de servicios con cuentas, donde la deserción sí se observa [6]. Nada de eso significa que retener no importe. Significa que la cifra famosa no es evidencia y no debe gobernar tus decisiones.</p>
+          <p>La lección útil, sin hablar de dinero, es otra: mide tu propia deserción, en visitas. Cuántos clientes cruzaron su umbral de riesgo este periodo, cuántos volvieron después y cuántos no. Ese número —tuyo, de tu puerta, con tu ritmo de clientela— vale más que cualquier porcentaje de un artículo de 1990 sobre bancos y corredurías. La retención, que es el otro lado de esta misma moneda, tendrá su propio ensayo en esta serie; aquí basta dejar la advertencia: quien repite la cifra del 5 % sin su crítica está vendiendo, no midiendo.</p>
+          <div class="callout">
+            <p><strong>Qué hacer con esto:</strong> piensa en grados de riesgo, no en perdido o no perdido. El cliente no se apaga un día: se va apagando. Tu trabajo es notar la pendiente mientras todavía se puede hacer algo, no certificar la pérdida cuando ya es obvia.</p>
+          </div>
+          <h2 id="como-se-ve-en-tu-negocio">Cómo se ve en tu negocio</h2>
+          <p>Llevemos la inferencia a una regla concreta. Para que un cliente tenga ritmo hacen falta al menos tres días de visita registrados; su ritmo es la mediana de los huecos entre días de visita consecutivos —varias visitas el mismo día cuentan como un solo día, y si el negocio tiene horario guardado, los huecos se cuentan en días abiertos—. Mediana y no promedio, para que unas vacaciones no deformen la cadencia de golpe. Con ese ritmo, la alarma de riesgo se fija contra cada cliente, no contra el calendario: si viene más seguido que cada treinta días, la alarma suena al doble de su ritmo; si su ritmo es de treinta días o más, suena a su ritmo más un margen, donde el margen es el mayor entre treinta días y la mitad de su ritmo.</p>
+          <p>La tabla mental es corta y vale la pena interiorizarla. El cliente semanal, ritmo de siete días, entra en riesgo a los catorce días sin venir. El quincenal, ritmo de quince, a los treinta. El mensual, ritmo de treinta, a los sesenta. El trimestral, ritmo de noventa, a los ciento treinta y cinco. Fíjate en lo que la regla hace: para los ritmos rápidos exige reaccionar pronto —dos semanas de silencio en un semanal ya es una conversación— y para los ritmos lentos da aire, porque un trimestral que lleva cuarenta días sin venir no se ha atrasado ni una sola visita. La misma lógica que los modelos Pareto/NBD y BG/NBD formalizan con probabilidades [1][2] aparece aquí como umbral práctico: el silencio se juzga contra la cadencia propia.</p>
+          <p>¿Y quien todavía no tiene ritmo? Con uno o dos días de visita no hay cadencia que medir, y fingirla sería inventar. Para ellos la señal es otra, más tardía y con otro nombre: «No volvió». Nunca se marca antes de sesenta y un días sin venir, y si hay dos días de visita, tampoco antes de una vez y media el hueco que se observó entre ellos. Es prudencia deliberada: con tan poca historia, decir «se fue» sería afirmar algo que no sabes. La mayoría de los clientes de una o dos visitas no vuelven nunca —así es la forma de la frecuencia que vimos en el primer ensayo—, y tratarlos como emergencias llenaría tu lista de ruido y te quitaría tiempo para los que sí tenían un ritmo que se rompió.</p>
+          <p>El orden de la lista importa tanto como quién entra en ella. La urgencia útil no es «días sin venir», sino el atraso relativo: días sin venir divididos entre el umbral de ese cliente. Un semanal con veinte días sin venir lleva un atraso relativo mayor que un cliente de una sola visita hace cien días, y debe ir primero en tu lista de mensajes, aunque el segundo lleve más días de silencio absoluto. Y hay una banda final, la de los perdidos: más de ciento ochenta días sin venir y más del triple de su umbral. Esos clientes no desaparecen de tus conteos —siguen siendo parte de tu historia—, pero bajan en el orden, porque competir por tu primer mensaje del día contra un semanal atrasado sería desperdiciar la mejor oportunidad de reactivación que tienes.</p>
+          <p>También conviene decir lo que esta lectura no te da. No hay una sola «tasa de churn» de tu negocio que resuma todo en un porcentaje comparable con el de una suscripción, porque, como vimos, el numerador no se observa [3]. Lo que sí tienes son conteos honestos: cuántos están en riesgo hoy, cuántos cruzaron su umbral este periodo, cuántos volvieron. Y aparte, sin confundirla con el churn, la <strong>retención</strong> del periodo: de los que vinieron en el tramo anterior, cuántos volvieron en este. Retención y churn se miran, pero no son el mismo número ni se calculan igual; la retención tendrá su propio ensayo.</p>
+          <p><em>Ejemplo ilustrativo.</em> Es lunes y tienes tiempo para tres mensajes. Tu lista, ordenada por días absolutos, pondría primero a un cliente de una visita hace ciento veinte días, luego a un mensual con setenta días sin venir y luego a un semanal con veinte. Ordenada por atraso relativo, el orden se invierte donde importa: primero el semanal de veinte días —casi el triple de su ritmo, relación fuerte, atraso reciente—, después el mensual de setenta —apenas cruzó su umbral de sesenta— y al final, si sobra tiempo, el de una visita, que probablemente nunca tuvo intención de volver. Mismos tres nombres, dos mañanas distintas: una persigue fantasmas y la otra llega a tiempo. (Ejemplo ilustrativo, no datos de un negocio real.)</p>
+          <div class="callout">
+            <p><strong>Qué hacer con esto:</strong> ordena tu lista por atraso relativo al ritmo de cada cliente, no por días absolutos sin venir. El silencio más largo no es el más urgente; el silencio más raro para esa persona, sí.</p>
+          </div>
+          <h2 id="que-hacer-con-esto">Qué hacer con esto</h2>
+          <p>Saber quién está en riesgo solo sirve si cambia lo que haces el lunes por la mañana. La literatura sobre recuperar clientes —la <strong>reactivación</strong> o <em>win-back</em>— deja cuatro reglas prácticas.</p>
+          <p><strong>1. Escribe primero al de relación previa fuerte y atraso reciente.</strong> Jacquelyn Thomas, Robert Blattberg y Edward Fox modelaron en 2004 las dos preguntas de la reactivación a la vez: qué tan probable es que un cliente perdido acepte volver y cuánto dura su <strong>segunda etapa</strong>, el periodo de relación después de regresar [7]. En su aplicación, cuanto más tiempo había pasado desde la deserción, menor era la probabilidad de regreso [7]. La traducción práctica es directa: el semanal que lleva veinte días sin venir vale más, como primer mensaje, que el cliente de hace un año. No porque el de hace un año no importe, sino porque la probabilidad juega a favor del atraso reciente, y tu tiempo de mensajes es el recurso escaso.</p>
+          <p><strong>2. Ni demasiado pronto ni demasiado tarde.</strong> V. Kumar, Yashoda Bhagwat y Xi Zhang estudiaron en 2015 qué predice que un cliente perdido acepte volver, y encontraron tres cosas: la fuerza de la <strong>primera etapa</strong> —cuánto y cómo venía antes de irse— predice el regreso; el motivo de la salida importa; y la relación entre el tiempo desde la salida y la probabilidad de reactivación tiene forma de U invertida: contactar demasiado pronto o demasiado tarde funciona peor que hacerlo en el momento intermedio [8]. Su contexto era de telecomunicaciones con contrato, así que no se trasladan sus cifras; se traslada el cuándo y el a quién. Para tu negocio: no escribas al primer atraso leve —un semanal con nueve días sin venir probablemente solo se atrasó, y el mensaje suena a vigilancia— y no esperes a que el silencio sea de meses, cuando ya encontró otro lugar y tu mensaje compite contra un hábito nuevo. El momento intermedio es, justamente, cuando cruza su umbral de riesgo: el silencio ya es raro para él, pero todavía es reciente.</p>
+          <p><strong>3. No mandes lo mismo a todos.</strong> Recuerda el hallazgo de Ascarza, Netzer y Hardie: los que se van en silencio responden a las comunicaciones de forma distinta que los que se van abiertamente, y una estrategia única de retención no es apropiada [4]. En la práctica: el mensaje para el cliente en riesgo no es una promoción masiva ni un descuento a toda la lista. Es un mensaje breve, personal y sin presión —«te esperamos», «hace rato que no te vemos, ¿todo bien?»— que reconoce la relación sin exigir nada. Y segmenta por lo que sabes: no es lo mismo el frecuente que se atrasó que el de una visita que nunca volvió; el primero merece un mensaje personal hoy, el segundo quizá un mensaje general algún día, o ninguno.</p>
+          <p><strong>4. Mide tu propio número, en visitas.</strong> Cierra el ciclo con tu propia contabilidad de silencios: este periodo, ¿cuántos clientes cruzaron su umbral de riesgo?, ¿a cuántos les escribiste?, ¿cuántos volvieron después? No necesitas la cifra de nadie más [5][6]: necesitas tu serie, periodo contra periodo, para saber si tu lista de riesgo crece porque tu base crece o porque algo se está rompiendo. Y anota la segunda etapa de los que regresan [7][8]: un cliente reactivado que vuelve una vez y desaparece otra vez te está diciendo algo distinto que uno que retoma su ritmo. El primero quizá volvió por cortesía; el segundo, porque la relación seguía viva.</p>
+          <p>Una rutina semanal mínima, con lo que ya registras, se ve así: (1) revisa la lista de en riesgo ordenada por atraso relativo; (2) escribe hoy a los tres o cinco primeros, con mensaje personal y breve; (3) deja anotado a quién escribiste y cuándo, para no repetir el mensaje la semana siguiente como si nada; (4) al cerrar el periodo, cuenta cuántos cruzaron el umbral y cuántos volvieron, y compáralo contigo mismo, no contra ninguna cifra famosa. Cuatro pasos que convierten un silencio invisible en una decisión semanal.</p>
+          <p>Queda un puente abierto para el siguiente ensayo. Hoy ordenaste por riesgo: quién se está apagando. Pero no todos los clientes pesan igual en tu mes: unos pocos sostienen buena parte de las visitas, y perder a uno de ellos no es lo mismo que perder a un ocasional. Cómo se reparten tus clientes en niveles —y por qué ese reparto sigue una forma conocida desde hace un siglo— es el tema que sigue: la segmentación por percentil.</p>
+          <div class="bridge">
+            <p><strong>En Frecliente esto se ve en:</strong> el Directorio, donde «Necesitan atención» y el filtro «Por reactivar» ordenan a los clientes en riesgo por urgencia relativa a su ritmo; la etiqueta «En riesgo» en cada ficha, con su motivo en palabras simples («Normalmente viene cada ~7 días y ya lleva 20 sin venir»); y <em>Acciones de hoy</em> en el Panel, que pone primero a los clientes de nivel alto por reactivar. <a href="https://play.google.com/store/apps/details?id=com.frecliente.app" target="_blank" rel="noopener noreferrer">Descargar Frecliente</a></p>
+          </div>
+          <h2>Sigue leyendo</h2>
+          <ul>
+            <li><strong>El ritmo de tus clientes:</strong> la <a href="/blog/el-ritmo-de-tus-clientes.html">frecuencia de recompra</a> y el tiempo entre compras, la base sobre la que se mide todo silencio (ensayo #1 de la serie).</li>
+            <li><strong>Segmentación por percentil:</strong> cómo se reparten tus clientes en niveles y por qué unos pocos sostienen el mes (ensayo #3 de la serie).</li>
+            <li><strong>Retención:</strong> de los que vinieron en el periodo anterior, cuántos volvieron — el otro lado del churn (ensayo #5 de la serie).</li>
+          </ul>
+          <h2 id="referencias">Referencias</h2>
+          <ol class="refs">
+            <li>Schmittlein, D. C., Morrison, D. G. y Colombo, R. (1987). «Counting Your Customers: Who Are They and What Will They Do Next?». <em>Management Science</em>, 33(1), 1–24. DOI: 10.1287/mnsc.33.1.1. <a href="https://pubsonline.informs.org/doi/10.1287/mnsc.33.1.1" target="_blank" rel="noopener noreferrer">https://pubsonline.informs.org/doi/10.1287/mnsc.33.1.1</a></li>
+            <li>Fader, P. S., Hardie, B. G. S. y Lee, K. L. (2005). «&quot;Counting Your Customers&quot; the Easy Way: An Alternative to the Pareto/NBD Model». <em>Marketing Science</em>, 24(2), 275–284. DOI: 10.1287/mksc.1040.0098. <a href="https://brucehardie.com/papers/018/fader_et_al_mksc_05.pdf" target="_blank" rel="noopener noreferrer">https://brucehardie.com/papers/018/fader_et_al_mksc_05.pdf</a></li>
+            <li>Fader, P. S. y Hardie, B. G. S. (2009). «Probability Models for Customer-Base Analysis». <em>Journal of Interactive Marketing</em>, 23, 61–69. DOI: 10.1016/j.intmar.2008.11.003. <a href="https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Fader_hardie_jim_09.pdf" target="_blank" rel="noopener noreferrer">https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Fader_hardie_jim_09.pdf</a></li>
+            <li>Ascarza, E., Netzer, O. y Hardie, B. G. S. (2018). «Some Customers Would Rather Leave Without Saying Goodbye». <em>Marketing Science</em>, 37(1), 54–77. DOI: 10.1287/mksc.2017.1057. <a href="https://doi.org/10.1287/mksc.2017.1057" target="_blank" rel="noopener noreferrer">https://doi.org/10.1287/mksc.2017.1057</a></li>
+            <li>Reichheld, F. F. y Sasser, W. E. (1990). «Zero Defections: Quality Comes to Services». <em>Harvard Business Review</em>, 68(5), 105–111. <a href="https://pubmed.ncbi.nlm.nih.gov/10107082/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/10107082/</a> (Solo contraste; ver [6].)</li>
+            <li>Sharp, B. (2010). <em>How Brands Grow: What Marketers Don&#x27;t Know</em>. Oxford University Press.</li>
+            <li>Thomas, J. S., Blattberg, R. C. y Fox, E. J. (2004). «Recapturing Lost Customers». <em>Journal of Marketing Research</em>, 41(1), 31–45. <a href="https://www.researchgate.net/publication/228819557_Recapturing_Lost_Customers" target="_blank" rel="noopener noreferrer">https://www.researchgate.net/publication/228819557_Recapturing_Lost_Customers</a></li>
+            <li>Kumar, V., Bhagwat, Y. y Zhang, X. (2015). «Regaining &quot;Lost&quot; Customers: The Predictive Power of First-Lifetime Behavior, the Reason for Defection, and the Nature of the Win-Back Offer». <em>Journal of Marketing</em>, 79, 34–55. DOI: 10.1509/jm.14.0107. <a href="https://www.researchgate.net/publication/276526768_Regaining_Lost_Customers_The_Predictive_Power_of_First-Lifetime_Behavior_the_Reason_for_Defection_and_the_Nature_of_the_Win-Back_Offer" target="_blank" rel="noopener noreferrer">https://www.researchgate.net/publication/276526768_Regaining_Lost_Customers_The_Predictive_Power_of_First-Lifetime_Behavior_the_Reason_for_Defection_and_the_Nature_of_the_Win-Back_Offer</a></li>
+            <li>Fader, P. S. y Hardie, B. G. S. (2008). «Computing P(alive) Using the BG/NBD Model». Nota técnica de los autores. <a href="http://brucehardie.com/notes/021/palive_for_BGNBD.pdf" target="_blank" rel="noopener noreferrer">http://brucehardie.com/notes/021/palive_for_BGNBD.pdf</a></li>
+            <li>«Churn rate». <em>Wikipedia</em>. <a href="https://en.wikipedia.org/wiki/Churn_rate" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Churn_rate</a> (Solo como contraste de la definición contractual; no es fuente de cifras del ensayo.)</li>
+          </ol>
+        </article>
+        <nav class="note-nav" aria-label="Más notas del Blog">
+          <a class="note-nav-link prev" href="el-ritmo-de-tus-clientes.html"><span class="dir">← Nota anterior</span><span class="ttl">El ritmo de tus clientes: cada cuánto vuelven y por qué importa</span></a>
+        </nav>
+        <p class="back-bottom"><a class="back-link" href="https://frecliente.com/#blog">← Volver al Blog</a></p>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap frow">
+        <div class="brandline">
+          <img src="../assets/logo-mascota.png" alt="" />
+          Frecliente · frecliente.com
+        </div>
+        <div>La tarjeta de lealtad de tu negocio, sin papel y sin internet.</div>
+        <div>
+          <a class="mail-link" href="mailto:contacto@frecliente.com">
+            <i data-lucide="mail"></i>
+            Escríbenos: contacto@frecliente.com
+          </a>
+        </div>
+        <div>
+          <a class="mail-link" href="https://frecliente.com/#aviso-privacidad">
+            <i data-lucide="shield-check"></i>
+            Aviso de privacidad
+          </a>
+        </div>
+        <div>
+          <a class="mail-link" href="https://frecliente.com/terminos.html">
+            <i data-lucide="file-text"></i>
+            Términos y condiciones
+          </a>
+        </div>
+      </div>
+    </footer>
+    <script>
+      if (window.lucide) { lucide.createIcons(); }
+    </script>
+  </body>
+</html>
